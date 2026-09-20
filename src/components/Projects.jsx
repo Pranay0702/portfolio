@@ -1,4 +1,5 @@
 import Section from "./Section";
+import GlowCard from "./GlowCard";
 import { projects } from "../data/projects";
 
 export default function Projects() {
@@ -6,10 +7,7 @@ export default function Projects() {
     <Section id="projects" label="Projects" title="Things I've built">
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
-          <article
-            key={project.title}
-            className="group flex flex-col rounded-3xl border border-brand-100 bg-white p-7 transition-all hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-100/60"
-          >
+          <GlowCard key={project.title} className="h-full p-7">
             <h3 className="font-display text-xl font-bold">{project.title}</h3>
             <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
               {project.description}
@@ -19,7 +17,7 @@ export default function Projects() {
               {project.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-md bg-brand-50 px-2.5 py-1 text-xs font-medium text-brand-700"
+                  className="rounded-md bg-white px-2.5 py-1 text-xs font-medium text-brand-700 ring-1 ring-brand-100"
                 >
                   {tag}
                 </span>
@@ -39,9 +37,9 @@ export default function Projects() {
                 </a>
               ))}
             </div>
-          </article>
+          </GlowCard>
         ))}
       </div>
-    </Section>
+    </Section >
   );
 }

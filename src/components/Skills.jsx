@@ -1,4 +1,5 @@
 import Section from "./Section";
+import GlowCard from "./GlowCard";
 import { skills } from "../data/skills";
 
 export default function Skills() {
@@ -6,10 +7,7 @@ export default function Skills() {
     <Section id="skills" label="Skills" title="Tools I work with">
       <div className="grid gap-6 md:grid-cols-2">
         {skills.map((group) => (
-          <div
-            key={group.group}
-            className="rounded-3xl border border-brand-100 bg-brand-50/40 p-7"
-          >
+          <GlowCard key={group.group} className="h-full p-7">
             <h3 className="font-display text-lg font-bold">{group.group}</h3>
             <div className="mt-4 flex flex-wrap gap-2">
               {group.items.map((item) => (
@@ -21,7 +19,7 @@ export default function Skills() {
                 </span>
               ))}
             </div>
-          </div>
+          </GlowCard>
         ))}
       </div>
     </Section>
