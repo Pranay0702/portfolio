@@ -1,6 +1,7 @@
 export const projects = [
   {
     title: "RentHub",
+    icon: "house", // a drawing from src/data/sprites.js
     description:
       "A rental platform focused on smart search and secure stays, with a Spring Boot API and a React frontend.",
     tags: ["Spring Boot", "React", "Bootstrap", "PostgreSQL"],
@@ -11,6 +12,7 @@ export const projects = [
   },
   {
     title: "VehicleX",
+    icon: "car", // a drawing from src/data/sprites.js
     description:
       "A vehicle parts management system with an ASP.NET Core Web API (.NET 10) and a lightweight web frontend.",
     tags: [".NET", "C#", "JavaScript", "PostgreSQL"],
@@ -21,6 +23,7 @@ export const projects = [
   },
   {
     title: "Proxima",
+    icon: "network", // a drawing from src/data/sprites.js
     description:
       "A professional networking app where professionals connect, built with TypeScript, Node.js and MongoDB.",
     tags: ["TypeScript", "Node.js", "MongoDB", "React"],
@@ -28,6 +31,7 @@ export const projects = [
   },
   {
     title: "MovieHeram",
+    icon: "film", // a drawing from src/data/sprites.js
     description:
       "A collaborative movie web app built with Java, JSP and Spring Boot.",
     tags: ["Java", "JSP", "Spring Boot"],
@@ -35,6 +39,7 @@ export const projects = [
   },
   {
     title: "Liver Disease Prediction",
+    icon: "liver", // a drawing from src/data/sprites.js
     description:
       "A machine learning notebook that turns clinical and metabolic data into early liver disease insights.",
     tags: ["Python", "Jupyter", "Machine Learning"],

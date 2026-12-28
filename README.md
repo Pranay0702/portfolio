@@ -1,16 +1,27 @@
-# React + Vite
+# Pranay's Arcade
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio, built as a retro arcade. Four cabinets are playable games, and four hold everything about me.
 
-Currently, two official plugins are available:
+```sh
+npm install
+npm run dev      # start locally
+npm run build    # production build in dist/
+npm run lint
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Where things live
 
-## React Compiler
+| To change | Edit |
+| --- | --- |
+| Get to know me questions and facts | `src/data/about.js` |
+| Projects | `src/data/projects.js` |
+| Skills | `src/data/skills.js` |
+| Contact links and form address | `src/data/contact.js` |
+| Pixel drawings | `src/data/sprites.js` |
+| Cabinet names and colours | `src/data/machines.js` |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Every machine has its own link, such as `#/snake` or `#/projects`.
 
-## Expanding the ESLint configuration
+## Adding a game
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Write a `createGame(sfx)` function in `src/games/` that returns `score`, `over`, `step(input)`, `draw(ctx, best)` and `bot()`, then add it to `games` in `src/data/machines.js`. `bot()` plays the cabinet while nobody else is.
