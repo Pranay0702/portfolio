@@ -1,36 +1,29 @@
+export const intro =
+  "I build complete products, from the database and API to the interface people actually use. Mostly Java and Spring Boot on the backend, and React on the frontend.";
+
 export const facts = [
   { label: "Role", value: "Software Engineer" },
   { label: "Location", value: "Kathmandu, Nepal" },
   { label: "Main stack", value: "MERN, Spring Boot, .NET" },
+  { label: "Experience", value: "1+ year" },
   { label: "Status", value: "Open to collaborate" },
 ];
 
-// The "Get to know me" conversation. Add a question here and it appears on the machine.
-export const questions = [
+export const about = [
   {
-    ask: "Who are you?",
-    answer:
-      "Hi, I'm Pranay. I'm a full-stack developer from Kathmandu, Nepal. I started as an intern and grew into a full-time engineer.",
+    title: "My path",
+    text: "I started with a three-month internship, which grew into a full-time engineering job. I have over a year of experience.",
   },
   {
-    ask: "What do you like building?",
-    answer:
-      "Complete products, from the database and API to the interface people actually use. I care about clean APIs, reliable databases and interfaces that feel effortless.",
+    title: "What I care about",
+    text: "Clean APIs, reliable databases and interfaces that feel effortless to use.",
   },
   {
-    ask: "What do you work with?",
-    answer:
-      "Mostly Java and Spring Boot on the backend and React on the frontend. I've also built with .NET and Node.js.",
+    title: "What I work with",
+    text: "Java, Spring Boot and React day to day. I've also built with .NET, Node.js and Python.",
   },
   {
-    ask: "What are you learning now?",
-    answer:
-      "I'm going deeper into microservices, system design, Kotlin Multiplatform and cloud deployment.",
-  },
-  {
-    ask: "Can we work together?",
-    answer:
-      "Yes. I'm open to collaborating on impactful projects and to new opportunities. Send me a message and I'll get back to you.",
-    link: { label: "Write to me", href: "#/contact" },
+    title: "What I'm learning",
+    text: "Spring Boot microservices, system design, Kotlin Multiplatform for mobile, and cloud deployment with AWS and Railway.",
   },
 ];

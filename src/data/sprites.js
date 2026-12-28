@@ -1,7 +1,7 @@
 // Pixel drawings: each letter is a colour, each dot is empty.
 export const COLORS = {
-  r: "#e8452f", o: "#f5832f", y: "#f7bd33", w: "#ffeccb", t: "#35b5a6",
-  b: "#9fe0d6", g: "#8f7f99", k: "#24122e", s: "#c98a5b",
+  r: "#ec4b4b", o: "#ff9040", y: "#ffd04f", w: "#ffffff", t: "#35c07a",
+  b: "#7cc8ff", g: "#8c9ac0", k: "#16213f", s: "#f2b48a",
 };
 
 export const sprites = {
@@ -24,32 +24,30 @@ export const sprites = {
     "....gg..gg....",
     "...www..www...",
   ],
-  house: [
-    ".....rr.....", "....rrrr....", "...rrrrrr...", "..rrrrrrrr..", ".rrrrrrrrrr.",
-    "..wwwwwwww..", "..wyywwoow..", "..wyywwoow..", "..wwwwwoow..", "..wwwwwoow..",
-  ],
   car: [
     "....tttt....", "...tbbtbt...", "..tbbbtbbt..", "tttttttttttt", "yttttttttttr",
     "ttggttttggtt", ".gwwg..gwwg.", "..gg....gg..",
-  ],
-  network: [
-    "....yyyy....", "....yyyy....", "....yyyy....", "...w....w...", "..w......w..",
-    ".w........w.", "rrr......ttt", "rrrwwwwwwttt", "rrr......ttt",
-  ],
-  film: [
-    "wggwwggwwggw", "gwwggwwggwwg", "oooooooooooo", "oooowooooooo", "oooowwwooooo",
-    "oooowwwwwooo", "oooowwwooooo", "oooowooooooo", "oooooooooooo",
   ],
   liver: [
     "..rrrrrrrr..", ".rrrrrrrrrrr", "rrrrrrrrrrrr", "rrrrwrrrrrrr", "wwwwrwrwwwww",
     "rrrrrwwrrrr.", "rrrrrrrr....", ".rrrrr......",
   ],
-  star: [
-    ".....yy.....", ".....yy.....", "....yyyy....", "yyyyyyyyyyyy", ".yyykyykyyy.",
-    "..yykyykyy..", "..yyyyyyyy..", ".yyyyyyyyyy.", ".yyyy..yyyy.", ".yy......yy.",
+  fire1: [
+    "......r.......", ".....rr..r....", "....rrr..rr...", "....rorr.rr...", "...rroorrrr...",
+    "...rooyorror..", "..rroyyooorr..", "..royyyyyoor..", "..royywwyyor..", "...oywwwwyo...",
+    ".kkkssssskkkk.", "kksssskkssskk.",
   ],
-  letter: [
-    "wwwwwwwwwwww", "wrwwwwwwwwrw", "wwrwwwwwwrww", "wwwrwwwwrwww", "wwwwrwwrwwww",
-    "wwwwwrrwwwww", "wwwwwwwwwwww", "wwwwwwwwwwww",
+  fire2: [
+    "..............", "....r...r.....", "...rr..rrr....", "...rrr.rorr...", "...roorroorr..",
+    "..rroyoooyor..", "..royyyoyyor..", "..rooyyyyyor..", "..royywwyyor..", "...oywwwwyo...",
+    ".kkkssssskkkk.", "kksssskkssskk.",
+  ],
+  journal: [
+    "..tttttttttt", "..twwwwwwwwt", "rrtwggggggwt", "..twwwwwwwwt", "rrtwggggggwt",
+    "..twwwwwwwwt", "rrtwggggwwwt", "..twwwwwwwwt", "..tttttttttt",
+  ],
+  chart: [
+    "g.........yy", "g.........yy", "g......oo.yy", "g......oo.yy", "g...tt.oo.yy",
+    "g...tt.oo.yy", "gbb.tt.oo.yy", "gbb.tt.oo.yy", "gggggggggggg",
   ],
 };

@@ -4,15 +4,15 @@ export const SCREEN_H = 280;
 export const HUD = 16;
 
 export const C = {
-  bg: "#160b1e",
-  grid: "#22142c",
-  cream: "#ffeccb",
-  yellow: "#f7bd33",
-  orange: "#f5832f",
-  red: "#e8452f",
-  teal: "#35b5a6",
-  sky: "#9fe0d6",
-  grey: "#8f7f99",
+  bg: "#0a0e18",
+  grid: "#121829",
+  cream: "#ffffff",
+  yellow: "#ffd04f",
+  orange: "#ff9040",
+  red: "#ec4b4b",
+  teal: "#35c07a",
+  sky: "#7cc8ff",
+  grey: "#8c9ac0",
 };
 
 export function text(ctx, str, x, y, color = C.cream, align = "left") {

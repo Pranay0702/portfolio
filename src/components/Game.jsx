@@ -109,7 +109,7 @@ export default function Game({ machine }) {
               >
                 {{ ready: "Start game", paused: "Keep playing", over: "Play again" }[status]}
               </button>
-              {status === "over" && <a href="#/about">Get to know me instead</a>}
+              {status === "over" && <a href="#projects">See my projects</a>}
             </div>
           )}
         </div>
