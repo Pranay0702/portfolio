@@ -2,6 +2,18 @@
 
 My portfolio: one page drawn as an 8-bit night world. You scroll from the sky over Kathmandu down through the ground, past my work, to four playable games at the bottom.
 
+**[Visit the live site](https://pranay-shakya.vercel.app/)**
+
+![The top of the page: a moonlit 8-bit Kathmandu with the Boudhanath stupa and snowy mountains](docs/sky.jpg)
+
+| Projects | Games |
+| --- | --- |
+| ![The projects section, drawn as a lantern-lit mine](docs/projects.jpg) | ![Four arcade cabinets at the bottom of the page](docs/games.jpg) |
+
+Built with React and Vite. The scenery and games are drawn in code on HTML canvas.
+
+## Run it locally
+
 ```sh
 npm install
 npm run dev      # start locally
