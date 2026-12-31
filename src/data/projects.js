@@ -37,6 +37,22 @@ export const featured = [
     tags: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Socket.IO"],
     links: [{ label: "View code", href: `${github}/Proxima` }],
   },
+  {
+    title: "Pasal",
+    summary: "A 3D bag shop with AR and live order tracking.",
+    description:
+      "Shoppers view each bag in a real 3D place, change its colour, see it in their own room through AR and follow the order live. Admins manage stock, prices and orders. A portfolio project, so no payment is taken.",
+    image: "/projects/pasal.jpg",
+    alt: "Pasal home page: a rust-coloured backpack in front of its name in giant letters",
+    stats: [],
+    points: [
+      "Never sells the last bag twice, tested with many buyers at once",
+      "Updates the order page the moment an admin ships it, over SignalR",
+      "Has an AI shopping helper that can only suggest bags from the database",
+    ],
+    tags: ["React", "TypeScript", "Three.js", ".NET 10", "PostgreSQL", "SignalR"],
+    links: [{ label: "View code", href: `${github}/Pasal` }],
+  },
 ];
 
 // icon is a drawing from src/data/sprites.js
@@ -56,7 +72,7 @@ export const projects = [
     title: "EchoLog",
     icon: "journal",
     description:
-      "A cross-platform journal app with mood tracking, writing streaks, analytics, PDF export and a PIN lock.",
+      "A private, offline journal app with moods, photos, writing streaks, analytics and PDF export. A PIN or password encrypts the entries.",
     tags: [".NET MAUI", "Blazor", "C#", "SQLite"],
     links: [{ label: "View code", href: `${github}/EchoLog` }],
   },
@@ -69,12 +85,15 @@ export const projects = [
     links: [{ label: "View code", href: `${github}/nyc-311-service-requests-analysis` }],
   },
   {
-    title: "Liver Disease Prediction",
+    title: "NAFLD Mortality Prediction",
     icon: "liver",
     description:
-      "Compared four machine learning models on about 18,000 patient records, balancing the rare disease cases with SMOTE. Logistic regression ranked patients best, with a ROC-AUC of 0.82.",
-    tags: ["Python", "scikit-learn", "XGBoost", "Jupyter"],
-    links: [{ label: "View code", href: `${github}/liver_disease_prediction-` }],
+      "Predicts who died during a fatty liver disease study of 17,549 people. Compared four models, found and fixed data leakage, and reached a ROC-AUC of 0.85 with XGBoost. A learning project, not for medical use.",
+    tags: ["Python", "scikit-learn", "XGBoost", "Streamlit"],
+    links: [
+      { label: "Live demo", href: "https://nafld-mortality-prediction.streamlit.app/" },
+      { label: "View code", href: `${github}/nafld-mortality-prediction` },
+    ],
   },
 ];
 

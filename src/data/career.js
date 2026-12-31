@@ -3,8 +3,12 @@
 // Put your CV in the public folder and write its path here, e.g. "/pranay-shakya-cv.pdf"
 export const resume = "";
 
-// { role: "", company: "", dates: "", points: ["", ""] }, newest first
-export const experience = [];
+// Work done on the job. Keep bank and client names out of it.
+export const work = [
+  "Built the entire receive-remittance backend for a major commercial bank in Nepal",
+  "Worked on remittance integrations with other leading banks in Nepal",
+  "Worked on account checks that verify the holder's name and account number using ISO messaging",
+];
 
 // { course: "", school: "", dates: "" }
 export const education = [];

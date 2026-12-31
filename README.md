@@ -26,7 +26,7 @@ npm run lint
 | To change | Edit |
 | --- | --- |
 | Intro, facts and About me | `src/data/about.js` |
-| Resume, experience and education (hidden until filled in) | `src/data/career.js` |
+| Resume, banking work and education (each hidden while empty) | `src/data/career.js` |
 | Projects | `src/data/projects.js`, with screenshots in `public/projects/` |
 | Skills | `src/data/skills.js` |
 | Contact links and form address | `src/data/contact.js` |
