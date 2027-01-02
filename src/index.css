@@ -80,6 +80,16 @@ h3 { font-size: 17px; line-height: 1.5; color: var(--accent); }
 .story { display: grid; align-content: space-between; gap: 20px; }
 .story p { margin-top: 6px; }
 .job { margin-top: 16px; }
+.case-intro { max-width: 72ch; margin-top: 12px; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin: 26px 4px; counter-reset: step; }
+.steps li { position: relative; padding: 16px; background: #1a2233; box-shadow: var(--edge); font-size: 16px; line-height: 1.45; counter-increment: step; }
+.steps b { display: block; margin-bottom: 6px; font-size: 18px; color: var(--cream); }
+.steps b::before { content: counter(step) ". "; color: var(--accent); }
+/* A pixel arrow to the next step. */
+.steps li + li::before { content: ""; position: absolute; left: -24px; top: calc(50% - 10px); width: 12px; height: 20px; background: var(--accent); clip-path: polygon(0 0, 33% 0, 33% 20%, 66% 20%, 66% 40%, 100% 40%, 100% 60%, 66% 60%, 66% 80%, 33% 80%, 33% 100%, 0 100%); }
+.safeguards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 32px; }
+.safeguards dt { font-weight: 700; color: var(--accent); }
+#case-study .summary { margin-top: 22px; }
 
 .filter { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-bottom: 36px; }
 .filter > div { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -211,6 +221,8 @@ footer p, footer a { padding-inline: 12px; background: var(--panel); line-height
 
 @media (max-width: 900px) {
   .about, .contact, .cards, .feature, .feature:nth-of-type(even), .smaller li { grid-template-columns: minmax(0, 1fr); }
+  .steps, .safeguards { grid-template-columns: minmax(0, 1fr); }
+  .steps li + li::before { left: calc(50% - 6px); top: -30px; rotate: 90deg; }
   .feature:nth-of-type(even) .monitor { order: 0; }
   .feature .panel, .feature:nth-of-type(even) .panel { margin: -14px 12px 4px; }
   .skills .panel:nth-child(n) { grid-column: 1 / -1; }

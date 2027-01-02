@@ -12,7 +12,7 @@ export const skills = [
   },
   {
     group: "Databases",
-    items: ["PostgreSQL", "MySQL", "MongoDB", "SQLite"],
+    items: ["PostgreSQL", "Oracle", "MySQL", "MongoDB", "SQLite"],
   },
   {
     group: "Data & Machine Learning",

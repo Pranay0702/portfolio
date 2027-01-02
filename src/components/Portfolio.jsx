@@ -1,5 +1,5 @@
 import { about, facts, intro } from "../data/about";
-import { education, resume, work } from "../data/career";
+import { caseStudy, education, resume, work } from "../data/career";
 import { contacts } from "../data/contact";
 import { machines } from "../data/machines";
 import { core, skills } from "../data/skills";
@@ -67,6 +67,19 @@ export default function Portfolio({ away }) {
                 <h3>Banking and remittance work</h3>
                 <ul className="points">{work.map((w) => <li key={w}>{w}</li>)}</ul>
               </div>
+            )}
+            {caseStudy && (
+              <article className="panel" id="case-study">
+                <h3>{caseStudy.title}</h3>
+                <p className="case-intro">{caseStudy.intro}</p>
+                <ol className="steps">
+                  {caseStudy.steps.map((s) => <li key={s.title}><b>{s.title}</b>{s.text}</li>)}
+                </ol>
+                <dl className="safeguards">
+                  {caseStudy.points.map((x) => <div key={x.title}><dt>{x.title}</dt><dd>{x.text}</dd></div>)}
+                </dl>
+                <p className="summary">{caseStudy.result}</p>
+              </article>
             )}
             {education.length > 0 && (
               <div className="panel" id="education">
